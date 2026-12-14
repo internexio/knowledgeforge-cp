@@ -4,7 +4,7 @@
 > routed to the mode built to prevent that type's usual failure: skipped hypotheses, hidden
 > trade-offs, unreviewed specs, retry loops. Most requests need no mode and get a direct answer.
 
-[![Version](https://img.shields.io/badge/version-7.37.1-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-7.38.0-blue.svg)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green.svg)](LICENSE)
 [![Files](https://img.shields.io/badge/knowledge%20files-27-green.svg)](#setup)
 
@@ -91,8 +91,8 @@ the instructions, and the knowledge files are retrieved by Claude Projects as ne
 Claude Projects has no hooks and no file system, so these Claude Code features are not here:
 the pre-prompt routing hook, session lifecycle hooks, slash commands, and the file-based wiki
 tooling. The specs for the Project Continuity Layer (M27), Strategist Protocol (M28) and Role
-Agent Layer (M29) are not shipped as knowledge files, which is why the numbering skips from 26
-to 30. The Completion Gate spec (M30) is included, but the grader implementation
+Agent Layer (M29), and the Research Loop Protocol (M31), are not shipped as knowledge files,
+which is why the numbering skips from 26 to 30. The Completion Gate spec (M30) is included, but the grader implementation
 (`tools/kf-grader/`) lives in the main repo. Want everything? Use the Claude Code build or the
 main repo.
 
@@ -153,7 +153,8 @@ Full notes are in [CHANGELOG.md](CHANGELOG.md). Highlights since 7.22:
 | v7.27 to v7.33 | Aug 2026 | Premise invalidation, public-release scrub, Apache-2.0 |
 | v7.34 to v7.36 | Aug 2026 | KF-LOOP substrate (`26_KF_Loop_Substrate.md`) |
 | v7.37 | Nov 2026 | Completion Gate (M30) |
-| **v7.37.1** | **Dec 2026** | **Release-readiness: Apache-2.0, M30 shipped to CP, wiki-search status reconciled** |
+| v7.37.1 | Dec 2026 | Release-readiness: Apache-2.0, M30 shipped to CP, wiki-search status reconciled |
+| **v7.38.0** | **Dec 2026** | **Reconciled with the core line: M00, M03, M04, M07, M14, M16, M19, M20 updated** |
 
 ---
 

@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [7.38.0] - 2026-12-14
+
+### Changed
+
+- Reconciled with the core line: M00 7.36.0, M03 7.9.0, M04 7.6.0, M07 7.9.0, M14 6.8.0,
+  M16 7.6.0, M19 7.8.0, M20 7.3.0. Handoff Contract Registry now holds 15 contracts.
+- Still 27 knowledge files (01 to 26 plus 30).
+
+---
+
 ## [7.37.1] - 2026-12-14
 
 ### Added
