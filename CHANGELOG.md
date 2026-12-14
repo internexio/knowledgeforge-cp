@@ -7,6 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [7.40.0] - 2026-12-14
+
+### Changed
+
+- Instructions list the wiki frontmatter fields `21_Knowledge_Accretion.md` requires, ignore role-match routing (no Role Layer), and mark search, history, loop and gate files as specification only. About 11,750 characters. Re-paste them.
+- `23_Taxonomy_Enforcement.md`: the approved tag count was wrong (49, not 57); added idempotency, retries, webhooks, payments, reliability, observability, security and error-handling (57 of the 60 cap).
+- Knowledge files no longer carry HTML comments or trailing `# NEW` markers. `06_Quick_Reference.md` and `21_Knowledge_Accretion.md` wording fixed.
+- Re-upload every changed file, at least `00_Orchestrator_Reference.md`, `04`, `06`, `07`, `16`, `19`, `21`, `23`, `25` and `03`; replacing all 28 is simplest.
+
+---
+
 ## [7.39.3] - 2026-12-14
 
 ### Changed
