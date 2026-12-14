@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [7.39.1] - 2026-12-14
+
+### Changed
+
+- Wiki entries are now created as artifacts (taxonomy frontmatter, `YYYY-MM-DD_slug.md`) for you to save to the repo's `wiki/<domain>/` folder. Project knowledge is flat, so the wiki is never uploaded. Re-paste the instructions file.
+
+---
+
 ## [7.39.0] - 2026-12-14
 
 ### Changed

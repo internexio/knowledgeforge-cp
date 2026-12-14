@@ -4,7 +4,7 @@
 > routed to the mode built to prevent that type's usual failure: skipped hypotheses, hidden
 > trade-offs, unreviewed specs, retry loops. Most requests need no mode and get a direct answer.
 
-[![Version](https://img.shields.io/badge/version-7.39.0-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-7.39.1-blue.svg)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green.svg)](LICENSE)
 [![Files](https://img.shields.io/badge/knowledge%20files-27-green.svg)](#setup)
 
@@ -88,6 +88,12 @@ the instructions, and the knowledge files are retrieved by Claude Projects as ne
 > Without it the research variant runs degraded (web-search fallback, grounding capped at 0.6,
 > no ship disposition). Every other mode is unaffected.
 
+### Saving what it learns
+
+Project knowledge is flat, so the repo wiki cannot be uploaded here. When a session produces a
+finding worth keeping, the agent creates the wiki entry as an artifact: a markdown document with
+taxonomy frontmatter and a dated filename. Save it into your repo under `wiki/<domain>/`.
+
 ### What this build does not include
 
 Claude Projects has no hooks and no file system, so these Claude Code features are not here:
@@ -157,7 +163,8 @@ Full notes are in [CHANGELOG.md](CHANGELOG.md). Highlights since 7.22:
 | v7.37 | Nov 2026 | Completion Gate (M30) |
 | v7.37.1 | Dec 2026 | Release-readiness: Apache-2.0, M30 shipped to CP, wiki-search status reconciled |
 | v7.38.0 | Dec 2026 | Reconciled with the core line: M00, M03, M04, M07, M14, M16, M19, M20 updated |
-| **v7.39.0** | **Dec 2026** | **Project instructions cut to about 10,000 characters (limit 16,000); full orchestrator moved to `00_Orchestrator_Reference.md`** |
+| v7.39.0 | Dec 2026 | Project instructions cut to about 10,000 characters (limit 16,000); full orchestrator moved to `00_Orchestrator_Reference.md` |
+| **v7.39.1** | **Dec 2026** | **Wiki entries are created as artifacts you save to the repo; project knowledge is flat** |
 
 ---
 
