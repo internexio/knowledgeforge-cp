@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [7.40.1] - 2026-12-14
+
+### Changed
+
+- `06_Quick_Reference.md` body refreshed: all Critic and Expert variants, the 15-contract registry, grader and role-budget metrics, and the module list. Re-upload that one file. The instructions file is unchanged.
+
+---
+
 ## [7.40.0] - 2026-12-14
 
 ### Changed

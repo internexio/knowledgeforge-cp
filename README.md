@@ -4,7 +4,7 @@
 > routed to the mode built to prevent that type's usual failure: skipped hypotheses, hidden
 > trade-offs, unreviewed specs, retry loops. Most requests need no mode and get a direct answer.
 
-[![Version](https://img.shields.io/badge/version-7.40.0-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-7.40.1-blue.svg)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green.svg)](LICENSE)
 [![Files](https://img.shields.io/badge/knowledge%20files-27-green.svg)](#setup)
 
@@ -167,7 +167,8 @@ Full notes are in [CHANGELOG.md](CHANGELOG.md). Highlights since 7.22:
 | v7.39.1 | Dec 2026 | Wiki entries are created as artifacts you save to the repo; project knowledge is flat |
 | v7.39.2 | Dec 2026 | Instructions state that tooling named in the knowledge files (graders, hooks, search index) is not available here |
 | v7.39.3 | Dec 2026 | Instructions no longer forbid next steps after a review; template Recommendations and Next Steps stand |
-| **v7.40.0** | **Dec 2026** | **Completeness-audit fixes: wiki frontmatter, taxonomy tag count and 8 new tags, spec-only notes, comment-free knowledge files** |
+| v7.40.0 | Dec 2026 | Completeness-audit fixes: wiki frontmatter, taxonomy tag count and 8 new tags, spec-only notes, comment-free knowledge files |
+| **v7.40.1** | **Dec 2026** | **Quick Reference refreshed to the current framework** |
 
 ---
 
