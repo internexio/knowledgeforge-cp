@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [7.39.2] - 2026-12-14
+
+### Changed
+
+- Instructions now say that tools named in the knowledge files (`kf-grade`, `kf-route`, MemPalace, modules 27 to 29 and 31) do not exist in Claude Projects, so the agent reads them as specification and never claims to run them. The Completion Gate is spec only here. Re-paste the instructions file (about 11,400 characters).
+- `06_Quick_Reference.md` title no longer says "7.2".
+
+---
+
 ## [7.39.1] - 2026-12-14
 
 ### Changed
