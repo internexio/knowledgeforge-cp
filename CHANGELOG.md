@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [7.39.3] - 2026-12-14
+
+### Changed
+
+- Removed the instruction that forbade recommending or proposing next actions after a review. It conflicted with the Recommendations and Next Steps sections of the Critic and Builder templates. Re-paste the instructions file (about 11,300 characters).
+
+---
+
 ## [7.39.2] - 2026-12-14
 
 ### Changed
