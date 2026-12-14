@@ -7,6 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [7.39.0] - 2026-12-14
+
+### Changed
+
+- **`00_Project_Instructions-Claude.md` is now about 10,000 characters** (was about 49,000) to fit the Claude Projects limit of 16,000 for Project instructions. It has no comments. Routing, classification, chaining, verification and the knowledge-file index are kept.
+- **New knowledge file `00_Orchestrator_Reference.md`** holds the full orchestrator content (static rules, mode variants, examples, module table). Upload it with the other knowledge files: 28 files now, not 27.
+- Re-paste the instructions file into Project Instructions when you update.
+
+---
+
 ## [7.38.0] - 2026-12-14
 
 ### Changed

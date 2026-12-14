@@ -4,7 +4,7 @@
 > routed to the mode built to prevent that type's usual failure: skipped hypotheses, hidden
 > trade-offs, unreviewed specs, retry loops. Most requests need no mode and get a direct answer.
 
-[![Version](https://img.shields.io/badge/version-7.38.0-blue.svg)](CHANGELOG.md)
+[![Version](https://img.shields.io/badge/version-7.39.0-blue.svg)](CHANGELOG.md)
 [![License](https://img.shields.io/badge/license-Apache--2.0-green.svg)](LICENSE)
 [![Files](https://img.shields.io/badge/knowledge%20files-27-green.svg)](#setup)
 
@@ -65,14 +65,16 @@ the instructions, and the knowledge files are retrieved by Claude Projects as ne
 1. Create or open a Claude Project at [claude.ai](https://claude.ai).
 2. **Project Instructions:** paste the full contents of
    [`00_Project_Instructions-Claude.md`](00_Project_Instructions-Claude.md).
-3. **Project Knowledge:** upload all 27 files, `01_Navigator_Agent.md` through
-   `26_KF_Loop_Substrate.md` plus `30_Completion_Gate.md`.
+3. **Project Knowledge:** upload all 28 files: `00_Orchestrator_Reference.md`, then `01_Navigator_Agent.md` through
+   `26_KF_Loop_Substrate.md` plus `30_Completion_Gate.md`. The instructions file is about 10,000
+   characters, under the Claude Projects limit of 16,000.
 4. Start a conversation. Routing is automatic.
 
-**The 27 knowledge files**
+**The 28 knowledge files**
 
 | Files | What they are |
 |---|---|
+| `00` | Orchestrator reference: the full orchestrator (static rules, mode variants, role layer, examples, module table). The instructions file is a compact kernel of it |
 | `01` to `11` | The mode agents: Navigator, Builder, Coordination Patterns, Specification Templates, Expert, Quick Reference, Critic, Synthesizer, Debugger, Strategist, Calibrator |
 | `12` to `25` | Cognitive infrastructure: calibration, decision classification, metacognitive monitor, grounding scores, operational bounds, temporal knowledge, salience, memory, permissions, knowledge accretion, semantic wiki search, taxonomy, verbatim history, entity relationship analysis |
 | `26` | KF-LOOP substrate: iterative self-improvement loops |
@@ -92,8 +94,8 @@ Claude Projects has no hooks and no file system, so these Claude Code features a
 the pre-prompt routing hook, session lifecycle hooks, slash commands, and the file-based wiki
 tooling. The specs for the Project Continuity Layer (M27), Strategist Protocol (M28) and Role
 Agent Layer (M29), and the Research Loop Protocol (M31), are not shipped as knowledge files,
-which is why the numbering skips from 26 to 30. The Completion Gate spec (M30) is included, but the grader implementation
-(`tools/kf-grader/`) lives in the main repo. Want everything? Use the Claude Code build or the
+which is why the numbering skips from 26 to 30. The Completion Gate spec (M30) is included, but
+the grader implementation (`tools/kf-grader/`) lives in the main repo. Want everything? Use the Claude Code build or the
 main repo.
 
 ---
@@ -154,7 +156,8 @@ Full notes are in [CHANGELOG.md](CHANGELOG.md). Highlights since 7.22:
 | v7.34 to v7.36 | Aug 2026 | KF-LOOP substrate (`26_KF_Loop_Substrate.md`) |
 | v7.37 | Nov 2026 | Completion Gate (M30) |
 | v7.37.1 | Dec 2026 | Release-readiness: Apache-2.0, M30 shipped to CP, wiki-search status reconciled |
-| **v7.38.0** | **Dec 2026** | **Reconciled with the core line: M00, M03, M04, M07, M14, M16, M19, M20 updated** |
+| v7.38.0 | Dec 2026 | Reconciled with the core line: M00, M03, M04, M07, M14, M16, M19, M20 updated |
+| **v7.39.0** | **Dec 2026** | **Project instructions cut to about 10,000 characters (limit 16,000); full orchestrator moved to `00_Orchestrator_Reference.md`** |
 
 ---
 
